@@ -17,7 +17,7 @@ flask
 eventlet
 
 # python-socketio - Implementation of Socket.IO protocol for real-time bidirectional communication
-python-socketio==4.6.1
+python-socketio==5.14.0
 
 # opencv-contrib-python - Computer vision library with additional modules for image/video processing
 opencv-contrib-python
