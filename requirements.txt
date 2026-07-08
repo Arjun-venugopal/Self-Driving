@@ -23,4 +23,4 @@ python-socketio==4.6.1
 opencv-contrib-python
 
 #python-engineio - Python implementation of the Engine.IO WebSocket transport
-python-engineio==3.13.2
+python-engineio==4.13.2
